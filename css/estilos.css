@@ -1,0 +1,60 @@
+ * {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+    body {
+        margin:0;
+        background: #f2f6fa;
+        color: #333;
+    }
+    .header {
+        
+        background: linear-gradient(135deg, #0b3c6d, #1e88e5);
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        padding: 25px;
+    }
+    .Logo {
+        width: 90px;
+        height: 80px;
+    }
+    .nav {
+        text-align: right;
+        color: white;
+        display: flex;
+        gap: 20px;
+    }
+
+    .contenedor {
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+    }
+    .card {
+        background: white;
+        margin-bottom: 25px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    }
+    .card img {
+        max-width: 100%;
+        border-radius: 8px;
+        margin: 10px 0;
+    }
+    
+    #mapa {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    }
+
+    .footer {
+    background: linear-gradient(135deg, #0b3c6d, #1e88e5);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    }
+    
